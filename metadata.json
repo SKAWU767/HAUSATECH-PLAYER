@@ -1,0 +1,6 @@
+{
+  "name": "HausaTech Player",
+  "description": "A lightweight local audio and video media player with intuitive playback controls, queue management, and an adaptive studio interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

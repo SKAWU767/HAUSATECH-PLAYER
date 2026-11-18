@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HausaTech Player</string>
+    <string name="nav_player">Player</string>
+    <string name="nav_queue">Library</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="empty_stage_eyebrow">LOCAL AUDIO &amp; VIDEO</string>
+    <string name="empty_stage_title">Ready to play</string>
+    <string name="empty_stage_subtitle">Open local audio tracks or video files directly from your device with zero-clutter controls.</string>
+    <string name="action_open_media_files">Open Files</string>
+    <string name="action_open_audio">Audio</string>
+    <string name="action_pick_video">Pick Video</string>
+    <string name="action_add_files">Add Files</string>
+    <string name="action_clear_queue">Clear</string>
+    <string name="action_close">Close</string>
+
+    <string name="control_play">Play</string>
+    <string name="control_pause">Pause</string>
+    <string name="control_stop">Stop playback</string>
+    <string name="control_previous">Previous track</string>
+    <string name="control_next">Next track</string>
+    <string name="control_seek_back">Rewind 10 seconds</string>
+    <string name="control_seek_forward">Forward 10 seconds</string>
+    <string name="control_mute">Mute audio</string>
+    <string name="control_unmute">Unmute audio</string>
+    <string name="control_volume">Volume</string>
+    <string name="control_speed">Speed</string>
+    <string name="control_repeat_off">Repeat off</string>
+    <string name="control_repeat_all">Repeat all</string>
+    <string name="control_repeat_one">Repeat one</string>
+    <string name="control_shuffle">Toggle shuffle</string>
+    <string name="control_video_fit">Switch video aspect mode</string>
+    <string name="control_fullscreen">Toggle immersive view</string>
+    <string name="control_file_info">Media details</string>
+    <string name="control_remove_item">Remove from queue</string>
+
+    <string name="badge_audio">AUDIO</string>
+    <string name="badge_video">VIDEO</string>
+    <string name="status_playing">PLAYING</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_stopped">STOPPED</string>
+    <string name="status_buffering">LOADING</string>
+    <string name="status_ready">READY</string>
+
+    <string name="queue_title">Playback Queue</string>
+    <string name="queue_empty_title">No media files loaded</string>
+    <string name="queue_empty_subtitle">Load local audio or video files to build your listening and viewing queue.</string>
+    <string name="filter_all">All</string>
+    <string name="filter_audio">Audio</string>
+    <string name="filter_video">Video</string>
+    <string name="queue_count_format">%1$d items</string>
+    <string name="unknown_artist">Local File</string>
+
+    <string name="settings_title">Playback Settings</string>
+    <string name="settings_section_audio">Audio &amp; Speed</string>
+    <string name="settings_section_video">Video Display</string>
+    <string name="settings_section_behavior">Player Behavior</string>
+    <string name="settings_volume_label">Player Volume</string>
+    <string name="settings_speed_label">Playback Speed</string>
+    <string name="settings_aspect_label">Video Scaling</string>
+    <string name="settings_repeat_label">Repeat Mode</string>
+    <string name="settings_shuffle_label">Shuffle Queue</string>
+    <string name="settings_shuffle_desc">Randomize track order across loaded files</string>
+    <string name="settings_keep_screen_on_label">Keep Screen Awake</string>
+    <string name="settings_keep_screen_on_desc">Prevent display sleep while playing video</string>
+    <string name="settings_about_title">HausaTech Player</string>
+    <string name="settings_about_desc">Lightweight local audio and video player powered by Jetpack Media3 ExoPlayer.</string>
+
+    <string name="aspect_fit">Fit</string>
+    <string name="aspect_crop">Fill / Crop</string>
+    <string name="aspect_stretch">Stretch</string>
+
+    <string name="details_title">Media Information</string>
+    <string name="details_file_name">File Name</string>
+    <string name="details_type">Format</string>
+    <string name="details_duration">Duration</string>
+    <string name="details_size">File Size</string>
+    <string name="details_resolution">Resolution</string>
+    <string name="details_artist">Artist</string>
+    <string name="details_album">Album</string>
+
+    <string name="error_playback_generic">Unable to play this media file. The file format may be unsupported or no longer accessible.</string>
+    <string name="error_dismiss">Dismiss</string>
+    <string name="cd_artwork_backdrop">Studio audio and cinema backdrop illustration</string>
+    <string name="cd_album_art">Embedded track album artwork</string>
+</resources>
